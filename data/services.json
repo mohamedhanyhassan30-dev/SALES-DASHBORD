@@ -1,0 +1,45 @@
+[
+  {
+    "id": "visual-identity",
+    "title": "الهوية البصرية",
+    "items": [
+      { "id": "logo", "name": "إنشاء لوجو", "price": 600, "duration": 3 },
+      { "id": "company-profile", "name": "ملف تعريفي 6 صفحات", "price": 900, "duration": 4 },
+      { "id": "social-profile", "name": "تصميم بروفايل سوشيال", "price": 400, "duration": 2 },
+      { "id": "menu-design", "name": "تصميم منيو", "price": 800, "duration": 3 },
+      { "id": "business-kit", "name": "كارت بزنس + ورق مراسلات", "price": 500, "duration": 2 }
+    ]
+  },
+  {
+    "id": "visual-production",
+    "title": "الإنتاج المرئي",
+    "items": [
+      { "id": "motion-30", "name": "فيديو موشن جرافيك 30 ثانية", "price": 1000, "duration": 5 },
+      { "id": "simple-motion", "name": "فيديو موشن بسيط", "price": 700, "duration": 4 },
+      { "id": "reels-2", "name": "2 فيديو ريل", "price": 900, "duration": 3 }
+    ]
+  },
+  {
+    "id": "content-management",
+    "title": "إدارة المحتوى",
+    "items": [
+      { "id": "design-5", "name": "5 تصاميم", "price": 500, "duration": 4 },
+      { "id": "design-10", "name": "10 تصاميم", "price": 900, "duration": 7 },
+      { "id": "monthly-plan", "name": "خطة محتوى شهر", "price": 700, "duration": 3 },
+      { "id": "content-writing", "name": "كتابة محتوى", "price": 600, "duration": 3 }
+    ]
+  },
+  {
+    "id": "marketing-ads",
+    "title": "التسويق والإعلانات",
+    "items": [
+      { "id": "mini-plan", "name": "خطة تسويق Mini", "price": 1000, "duration": 5 },
+      { "id": "ads-setup", "name": "إعداد حساب إعلاني + بيكسل", "price": 800, "duration": 2 }
+    ]
+  },
+  {
+    "id": "consulting",
+    "title": "استشارات",
+    "items": [{ "id": "consultation", "name": "جلسة استشارة", "price": 500, "duration": 1 }]
+  }
+]
